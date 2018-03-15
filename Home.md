@@ -32,3 +32,9 @@ This program required the use of a 2D array. The specific dimensions of this par
 Program 5: 
 
 This program will prompt the user to populate an array of student records. This program will ask the user to type in the names of 10 students. It will require their name, their age, and their ID number. Then it would print the array out neatly. Then it will display a menu with options the user can choose from. It will prompt the user to swap any 2 records and then it will print the newly updated array. Finally it will quit the program if chosen.
+
+***
+
+Fibonacci Sequence:
+
+In this project, I decided to build the Fibonacci sequence without the use of recursion. It consisted of arrays and loops to get the desired answer. It also has a menu with two choices for whether to compute a value or exit the program. 
